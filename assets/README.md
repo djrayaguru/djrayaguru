@@ -2,7 +2,7 @@
 
 <table>
 <tr>
-<td width="58%" valign="middle">
+<td width="52%" valign="middle">
 
 # Hey, I'm Divyajyoti Rayaguru 👋
 
@@ -15,9 +15,9 @@
 <a href="mailto:divyajyotirayaguru2018@gmail.com"><img src="https://img.shields.io/badge/Email-0d0d0d?style=for-the-badge&logo=gmail&logoColor=FF4136" /></a>
 
 </td>
-<td width="42%" align="center">
+<td width="48%" align="center">
 
-<img src="assets/portrait.svg" width="300" alt="portrait" />
+<img src="assets/portrait.svg" width="360" alt="portrait" />
 
 </td>
 </tr>
